@@ -1,9 +1,6 @@
 # 장승민 · Seungmin Jang
 
-경희대학교 소프트웨어융합학과에서 공부하고 있습니다. 데이터 분석과 컴퓨터비전 프로젝트를 거쳐, 지금은 로봇제어와 CV를 함께 다루는 Physical AI 엔지니어를 목표로 하고 있습니다.
-
-- HYPER 지원 중: 로봇제어 트랙 학습과 CV 프로젝트 참여가 목표
-- 관심 분야: Computer Vision, Robot Perception, Sensor Fusion, World Models
+경희대학교 산업경영공학과 24학번(재학)
 - 경험: AI·웹 개발 인턴, 기업 임원 AX 교육 보조 강사
 - 연락: jsmjsm030804@gmail.com
 
