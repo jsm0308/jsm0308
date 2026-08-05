@@ -18,8 +18,3 @@
 | [Tangerine](https://github.com/jsm0308/Tangerine) | Blender 합성 데이터부터 YOLO 검출·추적과 리포트까지 잇는 감귤 병해 실험 파이프라인 | Synthetic data × CV |
 | [Interview Question](https://github.com/jsm0308/interview-question) | TF-IDF·SVM 분류와 코사인 유사도를 이용한 직군별 면접 질문 추천 | KHUDA 기초 컨퍼런스 우수상 |
 
-> 모델 가중치가 남아 있지 않은 CV 프로젝트는 공개 저장 결과를 재생하는 Replay 데모로 범위를 명확히 표시했습니다. 실행 가능한 범위와 미포함 자산은 각 저장소 README에 적어 두었습니다.
-
-## Current direction
-
-2026년 하반기에는 HYPER에서 로봇제어를 체계적으로 공부하고, CV 프로젝트로 카메라·LiDAR 센서 활용과 로봇 인지 문제를 직접 다룰 계획입니다. 포트폴리오는 완성된 결과만 모으기보다 문제 정의, 실패 원인, 재현 가능한 범위를 함께 남기는 방향으로 관리하고 있습니다.
